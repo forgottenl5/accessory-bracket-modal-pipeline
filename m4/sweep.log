@@ -1,0 +1,255 @@
+256 designs requested, 4 already done, 252 to run, 3 worker(s), h = 3.0 mm
+[1/252] id=  6 rib_t= 7.60 base_t= 8.53 rib_h=13.04 | f1=542.7 Hz mass=329.9 g | 62s | elapsed 1.1 min, ETA 263.6 min
+[2/252] id=  5 rib_t= 9.87 base_t= 7.63 rib_h=32.28 | f1=551.9 Hz mass=368.6 g | 67s | elapsed 1.1 min, ETA 141.4 min
+[3/252] id=  4 rib_t= 6.16 base_t=11.28 rib_h=16.49 | f1=732.7 Hz mass=395.3 g | 74s | elapsed 1.3 min, ETA 104.2 min
+[4/252] id=  7 rib_t= 3.74 base_t= 4.38 rib_h=28.15 | f1=288.2 Hz mass=234.2 g | 25s | elapsed 1.5 min, ETA 91.2 min
+[5/252] id=  9 rib_t= 8.15 base_t= 6.57 rib_h=31.06 | f1=468.3 Hz mass=325.9 g | 39s | elapsed 1.9 min, ETA 93.9 min
+[6/252] id=  8 rib_t= 4.44 base_t=10.46 rib_h=11.15 | f1=609.9 Hz mass=361.9 g | 47s | elapsed 1.9 min, ETA 78.7 min
+[7/252] id= 10 rib_t=10.57 base_t= 9.72 rib_h=14.27 | f1=651.0 Hz mass=372.0 g | 74s | elapsed 2.7 min, ETA 94.6 min
+[8/252] id= 11 rib_t= 6.70 base_t= 5.32 rib_h=33.49 | f1=366.1 Hz mass=288.6 g | 66s | elapsed 3.0 min, ETA 91.4 min
+[9/252] id= 12 rib_t= 5.24 base_t= 8.32 rib_h=24.00 | f1=575.4 Hz mass=332.4 g | 71s | elapsed 3.1 min, ETA 83.8 min
+[10/252] id= 13 rib_t=11.45 base_t= 4.71 rib_h= 8.47 | f1=281.9 Hz mass=239.6 g | 35s | elapsed 3.3 min, ETA 79.6 min
+[11/252] id= 15 rib_t= 2.82 base_t= 7.46 rib_h=21.36 | f1=477.8 Hz mass=294.1 g | 67s | elapsed 4.2 min, ETA 92.6 min
+[12/252] id= 14 rib_t= 9.19 base_t=11.57 rib_h=36.20 | f1=833.6 Hz mass=465.1 g | 156s | elapsed 5.6 min, ETA 111.9 min
+[13/252] id= 16 rib_t= 3.12 base_t=11.92 rib_h=29.17 | f1=792.8 Hz mass=407.4 g | 139s | elapsed 5.6 min, ETA 103.2 min
+[14/252] id= 17 rib_t= 9.48 base_t= 7.05 rib_h= 9.84 | f1=430.0 Hz mass=293.7 g | 92s | elapsed 5.8 min, ETA 98.1 min
+[15/252] id= 19 rib_t= 5.54 base_t= 4.80 rib_h=15.61 | f1=307.4 Hz mass=238.9 g | 43s | elapsed 6.3 min, ETA 100.0 min
+[16/252] id= 18 rib_t=11.75 base_t= 8.17 rib_h=35.35 | f1=592.1 Hz mass=407.7 g | 94s | elapsed 7.2 min, ETA 105.7 min
+[17/252] id= 20 rib_t= 6.38 base_t= 9.80 rib_h= 8.17 | f1=555.0 Hz mass=347.2 g | 91s | elapsed 7.3 min, ETA 100.7 min
+[18/252] id= 21 rib_t=10.24 base_t= 5.16 rib_h=23.14 | f1=359.1 Hz mass=288.4 g | 65s | elapsed 7.4 min, ETA 96.3 min
+[19/252] id= 23 rib_t= 4.11 base_t= 6.91 rib_h=37.05 | f1=484.4 Hz mass=306.4 g | 65s | elapsed 8.4 min, ETA 102.6 min
+[20/252] id= 22 rib_t= 7.82 base_t=10.06 rib_h=21.67 | f1=703.3 Hz mass=385.2 g | 95s | elapsed 8.8 min, ETA 101.6 min
+[21/252] id= 24 rib_t= 3.41 base_t= 9.00 rib_h=20.07 | f1=576.3 Hz mass=332.6 g | 88s | elapsed 8.9 min, ETA 97.5 min
+[22/252] id= 25 rib_t= 7.28 base_t= 4.09 rib_h=39.68 | f1=264.4 Hz mass=277.4 g | 56s | elapsed 9.3 min, ETA 97.1 min
+[23/252] id= 27 rib_t= 5.83 base_t= 7.85 rib_h=25.15 | f1=550.7 Hz mass=326.9 g | 68s | elapsed 10.0 min, ETA 99.6 min
+[24/252] id= 26 rib_t= 9.54 base_t=11.24 rib_h= 5.13 | f1=628.6 Hz mass=380.1 g | 94s | elapsed 10.3 min, ETA 98.0 min
+[25/252] id= 28 rib_t= 4.83 base_t=10.86 rib_h=32.59 | f1=760.0 Hz mass=400.6 g | 76s | elapsed 10.6 min, ETA 95.9 min
+[26/252] id= 29 rib_t=11.20 base_t= 6.24 rib_h=17.35 | f1=436.8 Hz mass=302.1 g | 50s | elapsed 10.8 min, ETA 94.2 min
+[27/252] id= 31 rib_t= 2.57 base_t= 5.99 rib_h=12.19 | f1=328.3 Hz mass=251.8 g | 79s | elapsed 11.9 min, ETA 99.0 min
+[28/252] id= 30 rib_t= 8.78 base_t= 9.11 rib_h=27.84 | f1=658.2 Hz mass=383.1 g | 128s | elapsed 12.5 min, ETA 99.6 min
+[29/252] id= 32 rib_t= 2.41 base_t=10.54 rib_h=14.59 | f1=610.2 Hz mass=359.7 g | 129s | elapsed 13.0 min, ETA 99.8 min
+[30/252] id= 33 rib_t= 8.62 base_t= 6.43 rib_h=34.22 | f1=456.5 Hz mass=334.0 g | 82s | elapsed 13.3 min, ETA 98.1 min
+[31/252] id= 34 rib_t=11.35 base_t= 9.28 rib_h=10.59 | f1=588.0 Hz mass=353.5 g | 67s | elapsed 13.6 min, ETA 96.8 min
+[32/252] id= 35 rib_t= 4.99 base_t= 5.68 rib_h=30.63 | f1=393.2 Hz mass=277.7 g | 39s | elapsed 13.6 min, ETA 93.7 min
+[33/252] id= 37 rib_t= 9.73 base_t= 4.29 rib_h=20.62 | f1=288.1 Hz mass=258.1 g | 26s | elapsed 14.0 min, ETA 92.9 min
+[34/252] id= 36 rib_t= 6.02 base_t= 8.68 rib_h=35.87 | f1=621.4 Hz mass=365.4 g | 46s | elapsed 14.0 min, ETA 89.9 min
+[35/252] id= 38 rib_t= 7.15 base_t=11.42 rib_h=24.56 | f1=799.2 Hz mass=418.9 g | 59s | elapsed 14.6 min, ETA 90.5 min
+[36/252] id= 39 rib_t= 3.29 base_t= 7.55 rib_h= 8.90 | f1=396.0 Hz mass=287.9 g | 37s | elapsed 14.6 min, ETA 87.7 min
+[37/252] id= 40 rib_t= 3.99 base_t= 9.61 rib_h=25.90 | f1=651.9 Hz mass=356.6 g | 48s | elapsed 14.8 min, ETA 86.2 min
+[38/252] id= 41 rib_t= 7.70 base_t= 5.48 rib_h= 6.54 | f1=287.2 Hz mass=245.1 g | 30s | elapsed 15.1 min, ETA 85.0 min
+[39/252] id= 43 rib_t= 6.57 base_t= 6.73 rib_h=18.88 | f1=458.3 Hz mass=294.5 g | 33s | elapsed 15.4 min, ETA 84.0 min
+[40/252] id= 42 rib_t=10.44 base_t=10.37 rib_h=38.65 | f1=748.7 Hz mass=456.0 g | 58s | elapsed 15.6 min, ETA 82.7 min
+[41/252] id= 44 rib_t= 5.69 base_t=11.72 rib_h=13.64 | f1=729.2 Hz mass=399.1 g | 53s | elapsed 16.0 min, ETA 82.2 min
+[42/252] id= 45 rib_t=11.90 base_t= 7.37 rib_h=28.61 | f1=536.3 Hz mass=368.5 g | 47s | elapsed 16.2 min, ETA 80.8 min
+[43/252] id= 46 rib_t= 9.32 base_t= 8.47 rib_h=16.20 | f1=577.8 Hz mass=342.8 g | 49s | elapsed 16.4 min, ETA 79.8 min
+[44/252] id= 47 rib_t= 2.95 base_t= 4.62 rib_h=31.59 | f1=305.3 Hz mass=236.5 g | 26s | elapsed 16.4 min, ETA 77.6 min
+[45/252] id= 48 rib_t= 2.63 base_t= 8.00 rib_h= 5.70 | f1=390.2 Hz mass=294.7 g | 36s | elapsed 16.8 min, ETA 77.1 min
+[46/252] id= 49 rib_t= 8.99 base_t= 4.90 rib_h=25.58 | f1=336.8 Hz mass=280.4 g | 35s | elapsed 17.0 min, ETA 76.1 min
+[47/252] id= 51 rib_t= 5.36 base_t= 7.15 rib_h=38.94 | f1=506.8 Hz mass=327.5 g | 46s | elapsed 17.5 min, ETA 76.5 min
+[48/252] id= 50 rib_t=11.57 base_t=11.76 rib_h=19.75 | f1=829.3 Hz mass=441.1 g | 69s | elapsed 17.6 min, ETA 74.7 min
+[49/252] id= 52 rib_t= 6.87 base_t=10.14 rib_h=27.27 | f1=719.7 Hz mass=391.9 g | 61s | elapsed 18.0 min, ETA 74.6 min
+[50/252] id= 53 rib_t=10.73 base_t= 6.76 rib_h=11.76 | f1=439.1 Hz mass=295.9 g | 37s | elapsed 18.1 min, ETA 73.3 min
+[51/252] id= 54 rib_t= 8.00 base_t= 9.90 rib_h=32.91 | f1=714.6 Hz mass=406.8 g | 55s | elapsed 18.5 min, ETA 72.9 min
+[52/252] id= 55 rib_t= 4.29 base_t= 5.01 rib_h=18.08 | f1=323.1 Hz mass=241.3 g | 30s | elapsed 18.5 min, ETA 71.2 min
+[53/252] id= 56 rib_t= 3.58 base_t=11.08 rib_h=35.06 | f1=762.1 Hz mass=397.3 g | 64s | elapsed 19.2 min, ETA 72.2 min
+[54/252] id= 57 rib_t= 7.45 base_t= 7.95 rib_h=14.91 | f1=521.8 Hz mass=319.5 g | 46s | elapsed 19.3 min, ETA 70.6 min
+[55/252] id= 58 rib_t=10.03 base_t= 8.83 rib_h=29.77 | f1=642.6 Hz mass=391.4 g | 63s | elapsed 19.6 min, ETA 70.0 min
+[56/252] id= 59 rib_t= 6.32 base_t= 4.20 rib_h=10.30 | f1=245.9 Hz mass=219.0 g | 30s | elapsed 19.7 min, ETA 69.0 min
+[57/252] id= 60 rib_t= 4.66 base_t= 9.19 rib_h=21.96 | f1=618.2 Hz mass=346.5 g | 71s | elapsed 20.4 min, ETA 69.9 min
+[58/252] id= 61 rib_t=11.03 base_t= 5.84 rib_h=37.75 | f1=405.9 Hz mass=353.2 g | 77s | elapsed 20.8 min, ETA 69.7 min
+[59/252] id= 62 rib_t= 8.29 base_t=10.94 rib_h= 7.57 | f1=633.4 Hz mass=376.8 g | 86s | elapsed 21.2 min, ETA 69.2 min
+[60/252] id= 63 rib_t= 2.08 base_t= 6.09 rib_h=22.68 | f1=384.4 Hz mass=258.6 g | 56s | elapsed 21.4 min, ETA 68.4 min
+[61/252] id= 65 rib_t= 8.39 base_t= 7.61 rib_h=23.84 | f1=543.5 Hz mass=335.9 g | 70s | elapsed 22.3 min, ETA 69.9 min
+[62/252] id= 64 rib_t= 2.02 base_t=11.48 rib_h= 8.59 | f1=625.1 Hz mass=377.2 g | 94s | elapsed 22.4 min, ETA 68.7 min
+[63/252] id= 66 rib_t=10.97 base_t= 8.73 rib_h=20.93 | f1=626.3 Hz mass=370.3 g | 87s | elapsed 22.8 min, ETA 68.4 min
+[64/252] id= 67 rib_t= 4.76 base_t= 4.37 rib_h=36.59 | f1=288.3 Hz mass=252.6 g | 49s | elapsed 23.1 min, ETA 68.0 min
+[65/252] id= 69 rib_t=10.09 base_t= 5.72 rib_h=11.31 | f1=365.1 Hz mass=268.0 g | 60s | elapsed 23.8 min, ETA 68.5 min
+[66/252] id= 68 rib_t= 6.23 base_t= 9.37 rib_h=30.94 | f1=668.6 Hz mass=375.3 g | 93s | elapsed 24.0 min, ETA 67.5 min
+[67/252] id= 71 rib_t= 3.65 base_t= 6.47 rib_h=13.87 | f1=385.9 Hz mass=268.5 g | 60s | elapsed 24.8 min, ETA 68.5 min
+[68/252] id= 70 rib_t= 7.36 base_t=10.62 rib_h=33.91 | f1=762.6 Hz mass=420.1 g | 102s | elapsed 24.8 min, ETA 67.2 min
+[69/252] id= 72 rib_t= 4.19 base_t= 8.43 rib_h=31.89 | f1=589.9 Hz mass=337.1 g | 75s | elapsed 25.2 min, ETA 66.9 min
+[70/252] id= 73 rib_t= 8.06 base_t= 4.54 rib_h=16.92 | f1=300.3 Hz mass=246.3 g | 46s | elapsed 25.6 min, ETA 66.4 min
+[71/252] id= 75 rib_t= 6.93 base_t= 7.28 rib_h=12.92 | f1=459.3 Hz mass=298.1 g | 70s | elapsed 26.4 min, ETA 67.3 min
+[72/252] id= 74 rib_t=10.64 base_t=11.69 rib_h=28.30 | f1=844.7 Hz mass=459.2 g | 118s | elapsed 26.8 min, ETA 67.0 min
+[73/252] id= 76 rib_t= 5.31 base_t=10.29 rib_h=18.57 | f1=676.1 Hz mass=371.3 g | 97s | elapsed 27.2 min, ETA 66.6 min
+[74/252] id= 77 rib_t=11.68 base_t= 6.68 rib_h=37.93 | f1=472.8 Hz mass=380.1 g | 87s | elapsed 27.8 min, ETA 67.0 min
+[75/252] id= 79 rib_t= 2.73 base_t= 5.42 rib_h=26.62 | f1=359.0 Hz mass=249.8 g | 54s | elapsed 28.1 min, ETA 66.2 min
+[76/252] id= 78 rib_t= 8.94 base_t= 9.55 rib_h= 6.85 | f1=538.6 Hz mass=343.6 g | 79s | elapsed 28.1 min, ETA 65.1 min
+[77/252] id= 81 rib_t= 9.26 base_t= 5.08 rib_h=32.74 | f1=348.6 Hz mass=304.5 g | 67s | elapsed 29.2 min, ETA 66.3 min
+[78/252] id= 80 rib_t= 3.05 base_t= 9.95 rib_h=17.23 | f1=607.7 Hz mass=350.6 g | 93s | elapsed 29.4 min, ETA 65.5 min
+[79/252] id= 82 rib_t=11.99 base_t=10.20 rib_h=12.61 | f1=674.0 Hz mass=383.5 g | 95s | elapsed 29.7 min, ETA 65.0 min
+[80/252] id= 83 rib_t= 5.63 base_t= 6.83 rib_h=27.44 | f1=480.1 Hz mass=305.1 g | 64s | elapsed 30.3 min, ETA 65.0 min
+[81/252] id= 85 rib_t=10.33 base_t= 7.20 rib_h=19.92 | f1=511.3 Hz mass=327.7 g | 66s | elapsed 30.8 min, ETA 65.0 min
+[82/252] id= 84 rib_t= 6.62 base_t=11.84 rib_h=39.80 | f1=841.8 Hz mass=452.6 g | 114s | elapsed 31.3 min, ETA 64.8 min
+[83/252] id= 86 rib_t= 7.75 base_t= 8.09 rib_h=24.72 | f1=577.2 Hz mass=344.9 g | 76s | elapsed 31.5 min, ETA 64.2 min
+[84/252] id= 87 rib_t= 3.88 base_t= 4.94 rib_h= 5.53 | f1=223.8 Hz mass=224.5 g | 45s | elapsed 31.6 min, ETA 63.1 min
+[85/252] id= 89 rib_t= 7.05 base_t= 6.00 rib_h= 7.75 | f1=328.0 Hz mass=258.5 g | 55s | elapsed 32.4 min, ETA 63.7 min
+[86/252] id= 88 rib_t= 3.34 base_t=10.91 rib_h=23.53 | f1=711.7 Hz mass=380.3 g | 91s | elapsed 32.8 min, ETA 63.3 min
+[87/252] id= 90 rib_t= 9.79 base_t= 9.15 rib_h=36.90 | f1=662.4 Hz mass=415.9 g | 108s | elapsed 33.4 min, ETA 63.3 min
+[88/252] id= 91 rib_t= 5.92 base_t= 5.76 rib_h=21.79 | f1=393.7 Hz mass=273.0 g | 59s | elapsed 33.4 min, ETA 62.3 min
+[89/252] id= 92 rib_t= 5.08 base_t= 8.76 rib_h= 9.44 | f1=493.9 Hz mass=321.6 g | 75s | elapsed 34.0 min, ETA 62.3 min
+[90/252] id= 93 rib_t=11.29 base_t= 4.14 rib_h=29.60 | f1=275.2 Hz mass=290.9 g | 55s | elapsed 34.3 min, ETA 61.7 min
+[91/252] id= 94 rib_t= 8.71 base_t=11.01 rib_h=15.76 | f1=734.0 Hz mass=398.7 g | 92s | elapsed 35.0 min, ETA 61.8 min
+[92/252] id= 95 rib_t= 2.34 base_t= 7.89 rib_h=35.23 | f1=533.6 Hz mass=310.6 g | 71s | elapsed 35.2 min, ETA 61.3 min
+[93/252] id= 96 rib_t= 2.48 base_t= 8.57 rib_h=29.00 | f1=567.8 Hz mass=323.5 g | 78s | elapsed 35.6 min, ETA 60.8 min
+[94/252] id= 97 rib_t= 8.84 base_t= 4.46 rib_h=13.21 | f1=287.2 Hz mass=239.3 g | 47s | elapsed 35.7 min, ETA 60.1 min
+[95/252] id= 99 rib_t= 4.90 base_t= 7.72 rib_h=16.32 | f1=494.9 Hz mass=305.7 g | 67s | elapsed 36.7 min, ETA 60.6 min
+[96/252] id=100 rib_t= 5.78 base_t=10.71 rib_h= 6.15 | f1=586.6 Hz mass=363.9 g | 84s | elapsed 37.1 min, ETA 60.4 min
+[97/252] id= 98 rib_t=11.11 base_t=11.31 rib_h=31.43 | f1=822.1 Hz mass=463.6 g | 115s | elapsed 37.2 min, ETA 59.4 min
+[98/252] id=101 rib_t= 9.64 base_t= 6.32 rib_h=26.33 | f1=451.0 Hz mass=320.2 g | 72s | elapsed 37.9 min, ETA 59.6 min
+[99/252] id=103 rib_t= 3.51 base_t= 5.58 rib_h=38.53 | f1=381.5 Hz mass=270.4 g | 58s | elapsed 38.1 min, ETA 58.9 min
+[100/252] id=102 rib_t= 7.22 base_t= 9.45 rib_h=19.04 | f1=645.3 Hz mass=362.2 g | 87s | elapsed 38.6 min, ETA 58.7 min
+[101/252] id=105 rib_t= 7.93 base_t= 7.39 rib_h=36.03 | f1=529.5 Hz mass=353.9 g | 74s | elapsed 39.3 min, ETA 58.8 min
+[102/252] id=104 rib_t= 4.06 base_t=11.52 rib_h=20.50 | f1=746.9 Hz mass=395.9 g | 94s | elapsed 39.5 min, ETA 58.0 min
+[103/252] id=106 rib_t=10.19 base_t= 8.27 rib_h= 9.33 | f1=501.7 Hz mass=322.8 g | 70s | elapsed 39.8 min, ETA 57.5 min
+[104/252] id=107 rib_t= 6.48 base_t= 4.63 rib_h=24.17 | f1=311.5 Hz mass=254.1 g | 50s | elapsed 40.2 min, ETA 57.2 min
+[105/252] id=109 rib_t=11.81 base_t= 5.28 rib_h=14.43 | f1=358.6 Hz mass=273.1 g | 55s | elapsed 40.7 min, ETA 57.0 min
+[106/252] id=108 rib_t= 5.44 base_t= 9.63 rib_h=34.34 | f1=684.6 Hz mass=379.7 g | 88s | elapsed 40.9 min, ETA 56.4 min
+[107/252] id=111 rib_t= 3.18 base_t= 6.53 rib_h=10.98 | f1=356.8 Hz mass=265.4 g | 53s | elapsed 41.6 min, ETA 56.3 min
+[108/252] id=110 rib_t= 9.39 base_t=10.38 rib_h=30.21 | f1=752.1 Hz mass=423.8 g | 95s | elapsed 41.8 min, ETA 55.7 min
+[109/252] id=112 rib_t= 2.87 base_t=10.10 rib_h=37.36 | f1=689.4 Hz mass=369.0 g | 74s | elapsed 42.1 min, ETA 55.3 min
+[110/252] id=113 rib_t= 9.08 base_t= 7.00 rib_h=22.39 | f1=497.9 Hz mass=322.4 g | 60s | elapsed 42.6 min, ETA 55.0 min
+[111/252] id=115 rib_t= 5.14 base_t= 5.24 rib_h= 7.45 | f1=270.0 Hz mass=236.2 g | 43s | elapsed 42.9 min, ETA 54.4 min
+[112/252] id=114 rib_t=11.50 base_t= 9.85 rib_h=22.83 | f1=712.1 Hz mass=405.5 g | 79s | elapsed 43.1 min, ETA 53.8 min
+[113/252] id=116 rib_t= 6.80 base_t= 8.24 rib_h=15.30 | f1=538.1 Hz mass=324.5 g | 64s | elapsed 43.6 min, ETA 53.7 min
+[114/252] id=117 rib_t=10.51 base_t= 4.86 rib_h=34.64 | f1=329.2 Hz mass=315.9 g | 52s | elapsed 43.7 min, ETA 52.9 min
+[115/252] id=118 rib_t= 8.24 base_t=11.99 rib_h=10.14 | f1=733.1 Hz mass=407.1 g | 82s | elapsed 44.4 min, ETA 52.9 min
+[116/252] id=119 rib_t= 4.38 base_t= 7.10 rib_h=29.88 | f1=496.2 Hz mass=305.1 g | 53s | elapsed 44.5 min, ETA 52.2 min
+[117/252] id=120 rib_t= 3.83 base_t= 9.05 rib_h=11.88 | f1=522.0 Hz mass=327.7 g | 64s | elapsed 44.8 min, ETA 51.7 min
+[118/252] id=121 rib_t= 7.54 base_t= 5.92 rib_h=27.12 | f1=415.8 Hz mass=297.3 g | 53s | elapsed 45.3 min, ETA 51.5 min
+[119/252] id=123 rib_t= 6.09 base_t= 6.17 rib_h=33.31 | f1=433.6 Hz mass=302.8 g | 58s | elapsed 45.7 min, ETA 51.1 min
+[120/252] id=122 rib_t= 9.96 base_t=10.80 rib_h=17.66 | f1=744.2 Hz mass=404.2 g | 83s | elapsed 45.9 min, ETA 50.5 min
+[121/252] id=125 rib_t=10.80 base_t= 7.81 rib_h= 5.85 | f1=425.8 Hz mass=303.2 g | 51s | elapsed 46.6 min, ETA 50.4 min
+[122/252] id=124 rib_t= 4.59 base_t=11.16 rib_h=25.46 | f1=758.0 Hz mass=396.7 g | 82s | elapsed 46.7 min, ETA 49.7 min
+[123/252] id=127 rib_t= 2.17 base_t= 4.06 rib_h=19.35 | f1=246.7 Hz mass=209.4 g | 35s | elapsed 47.2 min, ETA 49.5 min
+[124/252] id=126 rib_t= 8.54 base_t= 8.91 rib_h=39.37 | f1=641.3 Hz mass=403.4 g | 85s | elapsed 47.3 min, ETA 48.8 min
+[125/252] id=128 rib_t= 2.20 base_t=10.34 rib_h=24.89 | f1=654.3 Hz mass=360.4 g | 75s | elapsed 47.9 min, ETA 48.7 min
+[126/252] id=129 rib_t= 8.49 base_t= 6.70 rib_h= 5.40 | f1=343.4 Hz mass=272.4 g | 48s | elapsed 48.0 min, ETA 48.0 min
+[127/252] id=131 rib_t= 4.63 base_t= 5.45 rib_h=19.79 | f1=360.9 Hz mass=255.6 g | 48s | elapsed 48.7 min, ETA 48.0 min
+[128/252] id=130 rib_t=10.76 base_t= 9.58 rib_h=39.96 | f1=690.5 Hz mass=444.8 g | 95s | elapsed 48.9 min, ETA 47.4 min
+[129/252] id=132 rib_t= 6.13 base_t= 8.44 rib_h=12.45 | f1=518.4 Hz mass=321.8 g | 66s | elapsed 49.1 min, ETA 46.8 min
+[130/252] id=133 rib_t= 9.92 base_t= 4.59 rib_h=27.57 | f1=311.4 Hz mass=284.8 g | 46s | elapsed 49.5 min, ETA 46.5 min
+[131/252] id=135 rib_t= 3.86 base_t= 7.34 rib_h=32.87 | f1=512.2 Hz mass=309.6 g | 53s | elapsed 50.0 min, ETA 46.1 min
+[132/252] id=134 rib_t= 7.50 base_t=11.69 rib_h=17.07 | f1=777.3 Hz mass=412.1 g | 90s | elapsed 50.4 min, ETA 45.8 min
+[133/252] id=136 rib_t= 4.41 base_t= 9.25 rib_h=15.87 | f1=578.7 Hz mass=339.0 g | 67s | elapsed 50.6 min, ETA 45.3 min
+[134/252] id=137 rib_t= 8.20 base_t= 5.65 rib_h=35.09 | f1=393.4 Hz mass=313.7 g | 56s | elapsed 50.9 min, ETA 44.8 min
+[135/252] id=139 rib_t= 6.83 base_t= 6.40 rib_h=29.45 | f1=452.6 Hz mass=307.7 g | 58s | elapsed 51.6 min, ETA 44.7 min
+[136/252] id=138 rib_t=10.47 base_t=10.51 rib_h= 9.55 | f1=645.8 Hz mass=376.7 g | 77s | elapsed 51.7 min, ETA 44.1 min
+[137/252] id=140 rib_t= 5.17 base_t=11.39 rib_h=36.78 | f1=802.9 Hz mass=422.1 g | 88s | elapsed 52.4 min, ETA 44.0 min
+[138/252] id=141 rib_t=11.46 base_t= 7.51 rib_h=21.94 | f1=542.9 Hz mass=347.6 g | 64s | elapsed 52.7 min, ETA 43.5 min
+[139/252] id=143 rib_t= 2.91 base_t= 4.26 rib_h= 7.89 | f1=205.0 Hz mass=208.9 g | 31s | elapsed 52.9 min, ETA 43.0 min
+[140/252] id=142 rib_t= 9.04 base_t= 8.65 rib_h=23.42 | f1=619.2 Hz mass=363.4 g | 76s | elapsed 52.9 min, ETA 42.3 min
+[141/252] id=145 rib_t= 9.36 base_t= 4.23 rib_h=14.00 | f1=274.4 Hz mass=237.6 g | 40s | elapsed 53.6 min, ETA 42.2 min
+[142/252] id=144 rib_t= 3.22 base_t= 8.86 rib_h=33.75 | f1=609.8 Hz mass=340.4 g | 69s | elapsed 53.8 min, ETA 41.7 min
+[143/252] id=147 rib_t= 5.49 base_t= 7.98 rib_h=11.44 | f1=473.3 Hz mass=307.1 g | 53s | elapsed 54.5 min, ETA 41.5 min
+[144/252] id=146 rib_t=11.78 base_t=11.11 rib_h=30.78 | f1=809.7 Hz mass=462.5 g | 106s | elapsed 54.7 min, ETA 41.0 min
+[145/252] id=148 rib_t= 6.53 base_t=10.97 rib_h=21.10 | f1=748.6 Hz mass=397.9 g | 85s | elapsed 55.3 min, ETA 40.8 min
+[146/252] id=149 rib_t=10.16 base_t= 6.12 rib_h=36.47 | f1=430.2 Hz mass=347.4 g | 65s | elapsed 55.5 min, ETA 40.3 min
+[147/252] id=150 rib_t= 7.89 base_t= 9.23 rib_h= 8.76 | f1=537.7 Hz mass=338.2 g | 68s | elapsed 55.8 min, ETA 39.9 min
+[148/252] id=151 rib_t= 4.10 base_t= 5.87 rib_h=23.71 | f1=396.3 Hz mass=267.0 g | 47s | elapsed 56.0 min, ETA 39.4 min
+[149/252] id=152 rib_t= 3.55 base_t=11.79 rib_h= 6.74 | f1=648.5 Hz mass=386.1 g | 79s | elapsed 56.8 min, ETA 39.3 min
+[150/252] id=153 rib_t= 7.19 base_t= 7.18 rib_h=26.76 | f1=511.5 Hz mass=323.7 g | 62s | elapsed 56.9 min, ETA 38.7 min
+[151/252] id=154 rib_t= 9.61 base_t= 8.03 rib_h=18.46 | f1=562.5 Hz mass=339.7 g | 67s | elapsed 57.2 min, ETA 38.2 min
+[152/252] id=155 rib_t= 5.82 base_t= 4.94 rib_h=38.07 | f1=333.6 Hz mass=278.9 g | 57s | elapsed 57.8 min, ETA 38.0 min
+[153/252] id=157 rib_t=11.08 base_t= 5.04 rib_h=12.77 | f1=332.4 Hz mass=259.5 g | 54s | elapsed 58.1 min, ETA 37.6 min
+[154/252] id=156 rib_t= 4.94 base_t= 9.93 rib_h=28.42 | f1=691.8 Hz mass=374.1 g | 94s | elapsed 58.4 min, ETA 37.2 min
+[155/252] id=159 rib_t= 2.52 base_t= 6.79 rib_h=16.77 | f1=406.7 Hz mass=273.7 g | 67s | elapsed 59.2 min, ETA 37.0 min
+[156/252] id=158 rib_t= 8.81 base_t=10.17 rib_h=32.00 | f1=736.4 Hz mass=418.4 g | 103s | elapsed 59.5 min, ETA 36.6 min
+[157/252] id=160 rib_t= 2.38 base_t= 9.75 rib_h=10.01 | f1=526.5 Hz mass=338.2 g | 74s | elapsed 59.7 min, ETA 36.1 min
+[158/252] id=161 rib_t= 8.67 base_t= 5.35 rib_h=30.05 | f1=371.3 Hz mass=299.1 g | 59s | elapsed 60.2 min, ETA 35.8 min
+[159/252] id=163 rib_t= 5.11 base_t= 6.60 rib_h=34.80 | f1=464.7 Hz mass=306.1 g | 56s | elapsed 60.6 min, ETA 35.5 min
+[160/252] id=162 rib_t=11.24 base_t=10.49 rib_h=15.18 | f1=713.5 Hz mass=395.7 g | 78s | elapsed 60.8 min, ETA 35.0 min
+[161/252] id=165 rib_t= 9.74 base_t= 7.49 rib_h= 7.29 | f1=423.1 Hz mass=297.8 g | 53s | elapsed 61.5 min, ETA 34.8 min
+[162/252] id=164 rib_t= 5.95 base_t=11.61 rib_h=22.96 | f1=792.9 Hz mass=412.5 g | 86s | elapsed 61.6 min, ETA 34.2 min
+[163/252] id=166 rib_t= 7.01 base_t= 8.35 rib_h=37.49 | f1=599.9 Hz mass=370.4 g | 73s | elapsed 62.0 min, ETA 33.9 min
+[164/252] id=167 rib_t= 3.38 base_t= 4.74 rib_h=22.23 | f1=308.1 Hz mass=234.4 g | 40s | elapsed 62.2 min, ETA 33.4 min
+[165/252] id=169 rib_t= 7.71 base_t= 6.30 rib_h=19.46 | f1=435.5 Hz mass=291.5 g | 54s | elapsed 62.9 min, ETA 33.2 min
+[166/252] id=168 rib_t= 3.92 base_t=10.66 rib_h=39.22 | f1=743.8 Hz mass=395.1 g | 83s | elapsed 63.0 min, ETA 32.6 min
+[167/252] id=170 rib_t=10.29 base_t= 9.42 rib_h=25.32 | f1=682.3 Hz mass=394.8 g | 79s | elapsed 63.5 min, ETA 32.3 min
+[168/252] id=171 rib_t= 6.66 base_t= 5.55 rib_h= 5.96 | f1=277.6 Hz mass=243.7 g | 45s | elapsed 63.7 min, ETA 31.8 min
+[169/252] id=172 rib_t= 5.66 base_t= 8.56 rib_h=17.80 | f1=565.7 Hz mass=331.1 g | 62s | elapsed 64.0 min, ETA 31.4 min
+[170/252] id=173 rib_t=11.95 base_t= 4.41 rib_h=33.20 | f1=294.9 Hz mass=314.2 g | 52s | elapsed 64.3 min, ETA 31.0 min
+[171/252] id=175 rib_t= 3.08 base_t= 7.66 rib_h=27.01 | f1=515.4 Hz mass=305.2 g | 57s | elapsed 64.9 min, ETA 30.8 min
+[172/252] id=174 rib_t= 9.22 base_t=11.31 rib_h=12.03 | f1=719.3 Hz mass=398.6 g | 83s | elapsed 65.0 min, ETA 30.3 min
+[173/252] id=176 rib_t= 2.78 base_t=11.21 rib_h=19.16 | f1=693.0 Hz mass=380.5 g | 80s | elapsed 65.7 min, ETA 30.0 min
+[174/252] id=178 rib_t=11.64 base_t= 8.97 rib_h= 6.27 | f1=507.2 Hz mass=333.2 g | 70s | elapsed 66.2 min, ETA 29.7 min
+[175/252] id=177 rib_t= 8.91 base_t= 7.82 rib_h=38.37 | f1=561.1 Hz mass=379.3 g | 78s | elapsed 66.2 min, ETA 29.1 min
+[176/252] id=179 rib_t= 5.35 base_t= 4.06 rib_h=26.16 | f1=265.7 Hz mass=236.2 g | 36s | elapsed 66.3 min, ETA 28.6 min
+[177/252] id=181 rib_t=10.61 base_t= 5.96 rib_h=16.48 | f1=411.7 Hz mass=290.2 g | 52s | elapsed 67.1 min, ETA 28.4 min
+[178/252] id=180 rib_t= 6.97 base_t= 9.07 rib_h=31.30 | f1=651.7 Hz mass=375.2 g | 77s | elapsed 67.5 min, ETA 28.1 min
+[179/252] id=182 rib_t= 8.03 base_t=10.83 rib_h=28.88 | f1=776.0 Hz mass=420.2 g | 88s | elapsed 67.8 min, ETA 27.6 min
+[180/252] id=183 rib_t= 4.24 base_t= 6.21 rib_h=13.37 | f1=373.5 Hz mass=263.8 g | 48s | elapsed 67.9 min, ETA 27.2 min
+[181/252] id=185 rib_t= 7.33 base_t= 4.77 rib_h=10.87 | f1=289.2 Hz mass=236.3 g | 38s | elapsed 68.4 min, ETA 26.8 min
+[182/252] id=184 rib_t= 3.69 base_t= 8.14 rib_h=30.35 | f1=562.6 Hz mass=324.4 g | 62s | elapsed 68.5 min, ETA 26.4 min
+[183/252] id=187 rib_t= 6.27 base_t= 7.02 rib_h=14.32 | f1=449.7 Hz mass=292.0 g | 55s | elapsed 69.3 min, ETA 26.1 min
+[184/252] id=186 rib_t=10.06 base_t=11.88 rib_h=34.49 | f1=857.7 Hz mass=476.3 g | 99s | elapsed 69.6 min, ETA 25.7 min
+[185/252] id=188 rib_t= 4.80 base_t=10.03 rib_h= 9.19 | f1=566.6 Hz mass=350.2 g | 73s | elapsed 69.7 min, ETA 25.3 min
+[186/252] id=189 rib_t=10.94 base_t= 6.88 rib_h=24.28 | f1=495.9 Hz mass=336.5 g | 66s | elapsed 70.4 min, ETA 25.0 min
+[187/252] id=191 rib_t= 2.07 base_t= 5.13 rib_h=36.14 | f1=339.6 Hz mass=243.5 g | 45s | elapsed 70.5 min, ETA 24.5 min
+[188/252] id=190 rib_t= 8.36 base_t= 9.78 rib_h=20.36 | f1=681.9 Hz mass=378.6 g | 74s | elapsed 70.8 min, ETA 24.1 min
+[189/252] id=193 rib_t= 8.27 base_t= 4.67 rib_h=37.18 | f1=311.8 Hz mass=295.9 g | 52s | elapsed 71.4 min, ETA 23.8 min
+[190/252] id=192 rib_t= 2.14 base_t= 8.30 rib_h=21.51 | f1=513.4 Hz mass=310.1 g | 62s | elapsed 71.5 min, ETA 23.3 min
+[191/252] id=194 rib_t=11.00 base_t=11.55 rib_h= 8.01 | f1=694.6 Hz mass=398.0 g | 86s | elapsed 72.2 min, ETA 23.1 min
+[192/252] id=195 rib_t= 4.71 base_t= 7.42 rib_h=23.27 | f1=507.7 Hz mass=306.7 g | 55s | elapsed 72.3 min, ETA 22.6 min
+[193/252] id=196 rib_t= 6.37 base_t=10.41 rib_h=35.51 | f1=744.4 Hz mass=408.9 g | 86s | elapsed 72.9 min, ETA 22.3 min
+[194/252] id=197 rib_t=10.00 base_t= 6.56 rib_h=15.48 | f1=447.8 Hz mass=298.8 g | 52s | elapsed 73.1 min, ETA 21.8 min
+[195/252] id=198 rib_t= 7.43 base_t= 9.66 rib_h=29.33 | f1=693.3 Hz mass=388.9 g | 78s | elapsed 73.6 min, ETA 21.5 min
+[196/252] id=199 rib_t= 3.64 base_t= 5.31 rib_h= 9.71 | f1=284.0 Hz mass=237.0 g | 44s | elapsed 73.6 min, ETA 21.0 min
+[197/252] id=200 rib_t= 4.34 base_t=11.35 rib_h=27.73 | f1=774.2 Hz mass=402.0 g | 81s | elapsed 74.4 min, ETA 20.8 min
+[198/252] id=201 rib_t= 7.98 base_t= 7.75 rib_h=12.33 | f1=490.4 Hz mass=311.5 g | 55s | elapsed 74.5 min, ETA 20.3 min
+[199/252] id=202 rib_t=10.71 base_t= 8.60 rib_h=32.48 | f1=626.3 Hz mass=399.4 g | 78s | elapsed 74.9 min, ETA 20.0 min
+[200/252] id=203 rib_t= 6.92 base_t= 4.49 rib_h=17.50 | f1=295.2 Hz mass=241.1 g | 40s | elapsed 75.1 min, ETA 19.5 min
+[201/252] id=204 rib_t= 5.42 base_t= 9.49 rib_h= 5.25 | f1=496.6 Hz mass=333.2 g | 64s | elapsed 75.6 min, ETA 19.2 min
+[202/252] id=205 rib_t=11.55 base_t= 5.61 rib_h=25.00 | f1=396.8 Hz mass=312.9 g | 56s | elapsed 75.9 min, ETA 18.8 min
+[203/252] id=207 rib_t= 2.68 base_t= 6.35 rib_h=39.53 | f1=435.2 Hz mass=280.7 g | 52s | elapsed 76.4 min, ETA 18.4 min
+[204/252] id=206 rib_t= 8.97 base_t=10.74 rib_h=20.18 | f1=748.8 Hz mass=404.2 g | 85s | elapsed 76.5 min, ETA 18.0 min
+[205/252] id=208 rib_t= 2.98 base_t=10.77 rib_h=13.20 | f1=625.7 Hz mass=366.4 g | 78s | elapsed 77.2 min, ETA 17.7 min
+[206/252] id=209 rib_t= 9.27 base_t= 6.14 rib_h=28.02 | f1=436.1 Hz mass=317.5 g | 59s | elapsed 77.4 min, ETA 17.3 min
+[207/252] id=210 rib_t=11.85 base_t= 9.02 rib_h=16.65 | f1=630.8 Hz mass=368.3 g | 73s | elapsed 77.7 min, ETA 16.9 min
+[208/252] id=211 rib_t= 5.71 base_t= 5.89 rib_h=32.16 | f1=410.8 Hz mass=290.9 g | 54s | elapsed 78.1 min, ETA 16.5 min
+[209/252] id=213 rib_t=10.38 base_t= 4.03 rib_h= 7.13 | f1=225.4 Hz mass=217.4 g | 32s | elapsed 78.3 min, ETA 16.1 min
+[210/252] id=212 rib_t= 6.59 base_t= 8.88 rib_h=26.34 | f1=629.3 Hz mass=358.4 g | 74s | elapsed 78.6 min, ETA 15.7 min
+[211/252] id=215 rib_t= 4.02 base_t= 7.77 rib_h=18.30 | f1=500.3 Hz mass=305.3 g | 56s | elapsed 79.2 min, ETA 15.4 min
+[212/252] id=214 rib_t= 7.65 base_t=11.13 rib_h=38.19 | f1=798.3 Hz mass=443.7 g | 93s | elapsed 79.6 min, ETA 15.0 min
+[213/252] id=216 rib_t= 3.31 base_t= 9.82 rib_h=36.31 | f1=677.5 Hz mass=366.0 g | 75s | elapsed 79.9 min, ETA 14.6 min
+[214/252] id=217 rib_t= 7.10 base_t= 5.21 rib_h=21.22 | f1=355.5 Hz mass=266.0 g | 51s | elapsed 80.1 min, ETA 14.2 min
+[215/252] id=219 rib_t= 6.04 base_t= 6.97 rib_h= 8.33 | f1=383.1 Hz mass=280.0 g | 52s | elapsed 80.8 min, ETA 13.9 min
+[216/252] id=218 rib_t= 9.68 base_t=10.06 rib_h=24.11 | f1=722.3 Hz mass=402.6 g | 85s | elapsed 81.0 min, ETA 13.5 min
+[217/252] id=220 rib_t= 5.01 base_t=11.96 rib_h=14.15 | f1=740.7 Hz mass=402.9 g | 86s | elapsed 81.5 min, ETA 13.1 min
+[218/252] id=221 rib_t=11.30 base_t= 7.07 rib_h=33.63 | f1=509.1 Hz mass=372.3 g | 74s | elapsed 82.0 min, ETA 12.8 min
+[219/252] id=222 rib_t= 8.57 base_t= 8.21 rib_h=11.04 | f1=508.9 Hz mass=321.2 g | 58s | elapsed 82.0 min, ETA 12.4 min
+[220/252] id=223 rib_t= 2.43 base_t= 4.83 rib_h=31.20 | f1=317.7 Hz mass=236.6 g | 41s | elapsed 82.2 min, ETA 12.0 min
+[221/252] id=225 rib_t= 8.76 base_t= 7.25 rib_h=17.92 | f1=502.1 Hz mass=315.7 g | 56s | elapsed 82.9 min, ETA 11.6 min
+[222/252] id=226 rib_t=11.18 base_t= 8.40 rib_h=27.40 | f1=613.0 Hz mass=383.4 g | 73s | elapsed 83.4 min, ETA 11.3 min
+[223/252] id=224 rib_t= 2.62 base_t=11.65 rib_h=33.04 | f1=775.0 Hz mass=400.0 g | 91s | elapsed 83.5 min, ETA 10.9 min
+[224/252] id=227 rib_t= 4.89 base_t= 4.50 rib_h=11.60 | f1=265.1 Hz mass=223.8 g | 37s | elapsed 83.6 min, ETA 10.4 min
+[225/252] id=229 rib_t= 9.52 base_t= 5.39 rib_h=39.10 | f1=368.4 Hz mass=330.6 g | 65s | elapsed 84.6 min, ETA 10.2 min
+[226/252] id=228 rib_t= 5.89 base_t= 9.52 rib_h=19.62 | f1=640.3 Hz mass=357.6 g | 74s | elapsed 84.6 min, ETA 9.7 min
+[227/252] id=230 rib_t= 7.25 base_t=10.26 rib_h= 5.57 | f1=559.2 Hz mass=354.7 g | 68s | elapsed 84.7 min, ETA 9.3 min
+[228/252] id=233 rib_t= 7.80 base_t= 4.34 rib_h=22.57 | f1=289.8 Hz mass=252.4 g | 39s | elapsed 85.3 min, ETA 9.0 min
+[229/252] id=231 rib_t= 3.46 base_t= 6.65 rib_h=25.74 | f1=449.6 Hz mass=283.0 g | 49s | elapsed 85.4 min, ETA 8.6 min
+[230/252] id=232 rib_t= 4.17 base_t= 8.70 rib_h= 7.72 | f1=462.7 Hz mass=315.7 g | 65s | elapsed 85.7 min, ETA 8.2 min
+[231/252] id=235 rib_t= 6.43 base_t= 7.58 rib_h=37.64 | f1=541.3 Hz mass=346.6 g | 65s | elapsed 86.5 min, ETA 7.9 min
+[232/252] id=234 rib_t=10.22 base_t=11.45 rib_h=22.11 | f1=812.5 Hz mass=433.3 g | 92s | elapsed 86.9 min, ETA 7.5 min
+[233/252] id=236 rib_t= 5.59 base_t=10.59 rib_h=29.62 | f1=744.5 Hz mass=396.5 g | 83s | elapsed 87.1 min, ETA 7.1 min
+[234/252] id=237 rib_t=11.73 base_t= 6.44 rib_h=10.40 | f1=410.1 Hz mass=287.1 g | 51s | elapsed 87.3 min, ETA 6.7 min
+[235/252] id=239 rib_t= 3.17 base_t= 5.69 rib_h=15.02 | f1=341.7 Hz mass=249.2 g | 48s | elapsed 87.9 min, ETA 6.4 min
+[236/252] id=238 rib_t= 9.46 base_t= 9.34 rib_h=34.92 | f1=677.5 Hz mass=412.0 g | 85s | elapsed 88.3 min, ETA 6.0 min
+[237/252] id=240 rib_t= 2.84 base_t= 9.18 rib_h=24.43 | f1=598.5 Hz mass=337.3 g | 64s | elapsed 88.4 min, ETA 5.6 min
+[238/252] id=241 rib_t= 9.13 base_t= 5.79 rib_h= 9.07 | f1=343.2 Hz mass=261.1 g | 51s | elapsed 88.7 min, ETA 5.2 min
+[239/252] id=243 rib_t= 5.27 base_t= 6.04 rib_h=20.79 | f1=408.5 Hz mass=274.2 g | 49s | elapsed 89.2 min, ETA 4.9 min
+[240/252] id=244 rib_t= 6.73 base_t=11.04 rib_h=10.72 | f1=666.0 Hz mass=381.6 g | 80s | elapsed 90.1 min, ETA 4.5 min
+[241/252] id=242 rib_t=11.40 base_t=10.94 rib_h=35.75 | f1=793.4 Hz mass=470.5 g | 107s | elapsed 90.1 min, ETA 4.1 min
+[242/252] id=245 rib_t=10.52 base_t= 7.93 rib_h=30.47 | f1=576.3 Hz mass=376.1 g | 72s | elapsed 90.4 min, ETA 3.7 min
+[243/252] id=247 rib_t= 4.46 base_t= 4.17 rib_h=34.06 | f1=273.2 Hz mass=242.0 g | 41s | elapsed 90.8 min, ETA 3.4 min
+[244/252] id=246 rib_t= 8.10 base_t= 8.79 rib_h=14.72 | f1=579.1 Hz mass=341.7 g | 66s | elapsed 91.2 min, ETA 3.0 min
+[245/252] id=248 rib_t= 3.76 base_t=10.23 rib_h=16.06 | f1=629.8 Hz mass=359.5 g | 74s | elapsed 91.7 min, ETA 2.6 min
+[246/252] id=249 rib_t= 7.55 base_t= 6.86 rib_h=31.70 | f1=489.9 Hz mass=328.9 g | 60s | elapsed 91.8 min, ETA 2.2 min
+[247/252] id=250 rib_t= 9.82 base_t= 9.98 rib_h=13.49 | f1=655.0 Hz mass=373.1 g | 76s | elapsed 92.4 min, ETA 1.9 min
+[248/252] id=251 rib_t= 6.18 base_t= 5.12 rib_h=28.72 | f1=350.2 Hz mass=271.1 g | 47s | elapsed 92.4 min, ETA 1.5 min
+[249/252] id=252 rib_t= 4.56 base_t= 8.12 rib_h=38.79 | f1=575.4 Hz mass=341.6 g | 62s | elapsed 92.8 min, ETA 1.1 min
+[250/252] id=253 rib_t=10.85 base_t= 4.97 rib_h=18.77 | f1=342.5 Hz mass=274.9 g | 48s | elapsed 93.2 min, ETA 0.7 min
+[251/252] id=255 rib_t= 2.29 base_t= 7.22 rib_h= 6.43 | f1=345.3 Hz mass=276.4 g | 44s | elapsed 93.5 min, ETA 0.4 min
+[252/252] id=254 rib_t= 8.43 base_t=11.87 rib_h=26.04 | f1=842.5 Hz mass=441.3 g | 78s | elapsed 93.7 min, ETA 0.0 min
+
+Done this session: 252 ok, 0 failed. Totals on disk: 256 ok, 0 failed. Files: data/dataset.csv, data/failures.csv
