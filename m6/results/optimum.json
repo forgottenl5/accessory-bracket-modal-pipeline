@@ -1,0 +1,13 @@
+{
+  "target_hz": 200.0,
+  "margin": 0.02,
+  "required_pred_hz": 204.0,
+  "model": "Gaussian process",
+  "rib_t": 2.6,
+  "base_t": 9.4,
+  "rib_h": 39.5,
+  "mass_g": 351.43250220000004,
+  "pred_f1_hz": 204.05312757090533,
+  "pred_sigma_hz": 0.10077059344832909,
+  "accessory_kg": 0.5
+}
