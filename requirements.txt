@@ -1,0 +1,11 @@
+# Python packages (versions actually used are recorded in requirements-tested.txt after assembly)
+build123d
+gmsh
+numpy
+scipy
+pandas
+scikit-learn
+xgboost
+matplotlib
+joblib
+# System packages (Ubuntu / WSL):  sudo apt install calculix-ccx libglu1-mesa

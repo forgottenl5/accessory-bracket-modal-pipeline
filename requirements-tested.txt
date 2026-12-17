@@ -1,0 +1,10 @@
+build123d==0.14.0
+gmsh==4.15.2
+joblib==1.6.0
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+xgboost==3.4.1
+# Tested with CalculiX ccx 2.21 (Ubuntu package calculix-ccx)
