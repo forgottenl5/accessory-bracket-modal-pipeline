@@ -1,0 +1,34 @@
+{
+  "best_model": "Gaussian process",
+  "features": [
+    "rib_t",
+    "base_t",
+    "rib_h"
+  ],
+  "target": "f1_hz",
+  "units": {
+    "rib_t": "mm",
+    "base_t": "mm",
+    "rib_h": "mm above base top",
+    "f1": "Hz"
+  },
+  "valid_ranges": {
+    "rib_t": [
+      2.0,
+      12.0
+    ],
+    "base_t": [
+      4.0,
+      12.0
+    ],
+    "rib_h": [
+      5.0,
+      40.0
+    ]
+  },
+  "n_train": 256,
+  "mesh_h_mm": 3.0,
+  "heldout_mape_pct": 0.0659,
+  "heldout_mae_hz": 0.2598,
+  "note": "Trained on simulated CalculiX data only. Valid only inside valid_ranges. Not validated against physical test."
+}
