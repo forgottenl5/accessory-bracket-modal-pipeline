@@ -175,7 +175,7 @@ The sweeps use 3 workers (about 1.6 GB RAM per solve). Trained model files are n
 
 ## Citations
 
-Items marked **TO VERIFY** must be checked against the primary source before this repo is made public.
+Items marked **TO VERIFY** are still being checked against primary sources. Until they are closed, treat those values as provisional (the material-sensitivity check above shows how much E matters).
 
 1. Euler–Bernoulli beam eigenvalue constants (βL). Currently sourced in the code from secondary papers (arXiv:2508.15343; arXiv:2010.04037, Table 11). **TO VERIFY**: replace with a primary textbook (e.g. Blevins, *Formulas for Natural Frequency and Mode Shape*) with page/table.
 2. Krejčí, J. & Beneš, P. (2020). A comparison of two modal analysis methods: an impact hammer versus laser vibrometry. *Acta Polytechnica* 60(5), 420–427. https://doi.org/10.14311/AP.2020.60.0420 (Tables 2 and 3). **TO VERIFY**: check the values used in `m2/benchmark_published.py` against the PDF tables.
