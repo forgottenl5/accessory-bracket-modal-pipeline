@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessory bracket: from CAD to an optimised design</title>
+<style>
+  :root { --ink:#1f2933; --muted:#5f6b7a; --line:#e3e7ec; --blue:#2a6fdb; --orange:#e8833a; --bg:#fafbfc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:980px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+  h2 { font-size:1.35rem; margin:56px 0 12px; }
+  .lede { font-size:1.12rem; color:var(--muted); max-width:720px; }
+  .hero { display:grid; grid-template-columns:1.1fr 1fr; gap:28px; align-items:center; margin-top:28px; }
+  .hero img { width:100%; border-radius:10px; background:#fff; border:1px solid var(--line); }
+  .stat { display:flex; gap:12px; flex-wrap:wrap; margin:18px 0 0; }
+  .stat div { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 14px; min-width:140px; }
+  .stat b { display:block; font-size:1.4rem; }
+  .stat span { color:var(--muted); font-size:.85rem; }
+  .note { border-left:4px solid var(--orange); background:#fff; padding:10px 14px; border-radius:6px; margin:22px 0; color:var(--ink); }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .step { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; cursor:pointer; transition:border-color .15s, box-shadow .15s; }
+  .step:hover, .step.on { border-color:var(--blue); box-shadow:0 2px 10px rgba(42,111,219,.12); }
+  .step .n { display:inline-block; width:26px; height:26px; border-radius:50%; background:var(--blue); color:#fff; text-align:center; font-weight:700; line-height:26px; margin-right:6px; }
+  .step h3 { display:inline; font-size:1rem; }
+  .step p { margin:8px 0 0; color:var(--muted); font-size:.92rem; }
+  .detail { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px; margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:center; }
+  .detail img { width:100%; border-radius:6px; }
+  .detail h3 { margin:0 0 6px; }
+  .detail ul { margin:6px 0 0; padding-left:18px; color:var(--muted); }
+  figure { margin:0; }
+  figure img { width:100%; background:#fff; border:1px solid var(--line); border-radius:10px; }
+  figcaption { color:var(--muted); font-size:.88rem; margin-top:6px; }
+  .lims { columns:2; color:var(--muted); }
+  a { color:var(--blue); }
+  footer { margin-top:60px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:16px; }
+  @media (max-width:760px){ .hero,.detail{grid-template-columns:1fr} .steps{grid-template-columns:1fr} .lims{columns:1} }
+</style>
+</head>
+<body>
+<main>
+  <h1>Designing a lighter engine-accessory bracket that doesn't resonate</h1>
+  <p class="lede">An engine shakes an accessory bracket hardest at about 200 Hz. If the bracket's own natural frequency sits near that, it resonates.
+     This project automates the whole engineering loop with free tools: draw the part, check the physics, simulate hundreds of designs, train a fast predictor, and find the lightest design that stays above 200 Hz.</p>
+
+  <div class="hero">
+    <img src="img/optimum_mode1.gif" alt="Animated first vibration mode of the optimised bracket">
+    <div>
+      <div class="stat">
+        <div><b>351 g</b><span>lightest passing design</span></div>
+        <div><b>204.4 Hz</b><span>confirmed by full FEA</span></div>
+        <div><b>0.08 %</b><span>predictor error on unseen designs</span></div>
+        <div><b>5 / 5</b><span>solver checks passed</span></div>
+      </div>
+      <div class="note"><b>Verified, not validated.</b> Everything here is simulation, checked first against textbook and published answers. No physical part was tested, and the 0.5 kg accessory mass is an assumed value.</div>
+    </div>
+  </div>
+
+  <h2>The process: click a step</h2>
+  <div class="steps" id="steps"></div>
+  <div class="detail" id="detail"></div>
+
+  <h2>Results at a glance</h2>
+  <figure>
+    <img src="img/summary.png" alt="Four-panel summary of verification, design sweep, predictor accuracy and material sensitivity">
+    <figcaption>1: solver checks against known answers. 2: all 256 simulated designs, with the optimum starred. 3: error of three predictors on designs they never saw. 4: the optimum re-solved with the aluminium's stiffness and density varied.</figcaption>
+  </figure>
+
+  <h2>What this does not claim</h2>
+  <ul class="lims">
+    <li>Linear vibration analysis only</li>
+    <li>Bolt holes treated as perfectly rigid</li>
+    <li>No damping, casting porosity or temperature</li>
+    <li>One bracket shape family</li>
+    <li>Predictor only valid inside the ranges it was trained on</li>
+    <li>Accessory mass assumed (0.5 kg), not from a datasheet</li>
+    <li>Not validated against physical test data</li>
+  </ul>
+
+  <footer>
+    Tools: build123d · Gmsh · CalculiX · scikit-learn · XGBoost. Full method, numbers, citations and the one-command rerun are in the
+    <a href="https://github.com/forgottenl5/accessory-bracket-modal-pipeline">GitHub repository</a>. MIT licence.
+  </footer>
+</main>
+
+<script>
+const STEPS = [
+  { t:"Check the solver", s:"Before trusting the software, test it on beams with known answers.",
+    img:"img/panel_verification.png",
+    h:"Step 1: Check the solver first",
+    pts:["Cantilever beam: +0.27 % from the textbook formula","Free-free beam: worst mode −1.18 %","Published lab beam (Krejčí & Beneš 2020): within 0.04 % of the paper's FEM","Same mesher as the bracket: +0.24 %","Accessory-mass method: within 0.49 %"]},
+  { t:"Build the bracket in code", s:"Base plate, vertical face, one rib. Three sizes vary.",
+    img:"img/bracket_geometry.png",
+    h:"Step 2: A parametric bracket",
+    pts:["Drawn in Python (build123d) and exported as STEP","Meshed automatically into 10-node tetrahedra (Gmsh), with quality checks","Bolt bores fixed and the accessory tied on rigidly","Varies rib thickness 2–12 mm, base thickness 4–12 mm, rib height 5–40 mm"]},
+  { t:"Simulate 256 designs", s:"Spread evenly over the design space; about a minute each.",
+    img:"img/panel_designs.png",
+    h:"Step 3: A data factory",
+    pts:["256 designs from a Sobol sequence, which covers the space evenly","Each run records its frequency and mass","Runs resume after a crash and log failures (0 of 256 failed)","Mesh size chosen from a convergence study: about 0.1–0.7 % accuracy floor"]},
+  { t:"Train a fast predictor", s:"Learn frequency from size: about 0.2 ms instead of a minute.",
+    img:"img/panel_predictor.png",
+    h:"Step 4: Machine-learning surrogate",
+    pts:["Compared a quadratic fit, a Gaussian process and XGBoost","Tested on held-out designs, 10 repeated splits","Gaussian process wins: 0.08 % mean error","Also tested at the 8 corners of the box, where prediction is hardest"]},
+  { t:"Search for the lightest", s:"Check 2.9 million designs against the 200 Hz target.",
+    img:"img/panel_designs.png",
+    h:"Step 5: Optimise",
+    pts:["Target 200 Hz, the 2nd-order excitation of a 4-cylinder engine at 6000 rpm","Required ≥ 204 Hz predicted, a 2 % margin","Found rib 2.6 mm, base 9.4 mm, rib height 39.5 mm, 351 g","13.9 g lighter than the best sampled design at the same 204 Hz requirement (5.2 g lighter than the best at 200 Hz with no margin)"]},
+  { t:"Confirm with real FEA", s:"Never trust the predictor alone.",
+    img:"img/panel_material.png",
+    h:"Step 6: Independent check",
+    pts:["Full FEA on the optimum: 204.4 Hz (finer mesh 204.2 Hz)","Clears 200 Hz across the quoted material range (202.9–217.1 Hz)","Mode shape: base plate bends and the face rocks the accessory"]}
+];
+const stepsEl = document.getElementById("steps"), det = document.getElementById("detail");
+function show(i){
+  [...stepsEl.children].forEach((c,k)=>c.classList.toggle("on",k===i));
+  const s = STEPS[i];
+  det.innerHTML = `<div><img src="${s.img}" alt="${s.h}"></div>
+    <div><h3>${s.h}</h3><ul>${s.pts.map(p=>`<li>${p}</li>`).join("")}</ul></div>`;
+}
+STEPS.forEach((s,i)=>{
+  const d=document.createElement("div"); d.className="step";
+  d.innerHTML=`<span class="n">${i+1}</span><h3>${s.t}</h3><p>${s.s}</p>`;
+  d.onclick=()=>show(i); stepsEl.appendChild(d);
+});
+show(0);
+</script>
+</body>
+</html>
