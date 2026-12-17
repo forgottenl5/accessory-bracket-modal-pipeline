@@ -1,0 +1,23 @@
+# generated solver files and scratch
+work*/
+runs*/
+__pycache__/
+*.pyc
+*.dat
+*.frd
+*.inp
+*.sta
+*.cvg
+*.12d
+*.step
+*.stl
+*.msh
+# logs can contain local paths
+logs/*.log
+# pickled models: version-bound; regenerate with the training scripts
+*.joblib
+# misc
+.venv/
+.ipynb_checkpoints/
+*.zip
+nohup.out
